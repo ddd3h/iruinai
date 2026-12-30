@@ -9,6 +9,14 @@
   },
   "scripts": {
     "start": "node server.js",
+    "service:start": "node scripts/service.js start",
+    "service:stop": "node scripts/service.js stop",
+    "service:restart": "node scripts/service.js restart",
+    "service:status": "node scripts/service.js status",
+    "service:logs": "node scripts/service.js logs",
+    "service:enable": "node scripts/service.js enable",
+    "service:disable": "node scripts/service.js disable",
+    "service:uninstall": "node scripts/service.js uninstall",
     "test": "node --test \"test/**/*.test.js\""
   },
   "dependencies": {
